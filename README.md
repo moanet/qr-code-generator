@@ -166,7 +166,7 @@ A：可以，MIT 许可证。注意 "QR Code" 是 DENSO WAVE INCORPORATED 的注
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 QR Code Generator contributors
+[MIT](LICENSE) © 2026 moanet
 
 ### 第三方组件
 
